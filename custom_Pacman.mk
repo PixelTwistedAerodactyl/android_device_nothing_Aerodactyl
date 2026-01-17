@@ -7,13 +7,15 @@
 $(call inherit-product, device/nothing/Aerodactyl/device-Pacman.mk)
 
 # Inherit from the LineageOS configuration.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+$(call inherit-product, vendor/custom/config/common_full_phone.mk)
 
 PRODUCT_BRAND := Nothing
 PRODUCT_DEVICE := Pacman
 PRODUCT_MANUFACTURER := Nothing
 PRODUCT_MODEL := A142
 PRODUCT_NAME := lineage_Pacman
+
+PIXELOS_MAINTAINER := TwistedVis
 
 PRODUCT_GMS_CLIENTID_BASE := android-nothing
 
